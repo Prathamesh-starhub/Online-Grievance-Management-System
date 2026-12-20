@@ -1,3 +1,4 @@
+<img width="950" height="539" alt="home" src="https://github.com/user-attachments/assets/cba39168-0e88-4d2d-8352-17803d0d9503" />
 # Online Grievance Management System (ICAN)
 
 **Diploma Project** | PHP + MySQL | XAMPP + phpMyAdmin
