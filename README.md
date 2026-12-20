@@ -8,7 +8,7 @@ A web application where students can submit complaints (grievances), staff can s
 
 | Home Page | Admin Reports | Student (Mobile) |
 |---|---|---|
-| ![Home](docs/screenshots/home.png) | ![Reports](docs/screenshots/admin-reports.png) | ![Mobile](docs/screenshots/student-mobile.png) |
+| ![Home](C:/Users/HP/Pictures/Screenshots/home.png) | ![Reports](docs/screenshots/admin-reports.png) | ![Mobile](docs/screenshots/student-mobile.png) |
 
 ## Table of Contents
 
