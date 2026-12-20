@@ -6,6 +6,9 @@
 
 <img width="950" height="539" alt="Screenshot 2026-12-20 164658" src="https://github.com/user-attachments/assets/365f9b44-e75b-4f72-8bed-aeb82e9b4392" />
 
+<img width="949" height="539" alt="Screenshot 2026-12-20 170253" src="https://github.com/user-attachments/assets/4f8eb2a2-e79c-4376-9cf6-9f86b13a9ff0" />
+
+
 # Online Grievance Management System (ICAN)
 
 **Diploma Project** | PHP + MySQL | XAMPP + phpMyAdmin
