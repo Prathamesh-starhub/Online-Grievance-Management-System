@@ -1,15 +1,16 @@
+## Screenshots
+
 <img width="950" height="539" alt="home" src="https://github.com/user-attachments/assets/cba39168-0e88-4d2d-8352-17803d0d9503" />
+
+<img width="948" height="539" alt="Screenshot 2026-12-20 164518" src="https://github.com/user-attachments/assets/955bfd31-c8c5-4416-9b4d-d59330460436" />
+
+<img width="950" height="539" alt="Screenshot 2026-12-20 164658" src="https://github.com/user-attachments/assets/365f9b44-e75b-4f72-8bed-aeb82e9b4392" />
+
 # Online Grievance Management System (ICAN)
 
 **Diploma Project** | PHP + MySQL | XAMPP + phpMyAdmin
 
 A web application where students can submit complaints (grievances), staff can solve them, and the administrator can manage the whole system.
-
-## Screenshots
-
-| Home Page | Admin Reports | Student (Mobile) |
-|---|---|---|
-| ![Home](C:/Users/HP/Pictures/Screenshots/home.png) | ![Reports](docs/screenshots/admin-reports.png) | ![Mobile](docs/screenshots/student-mobile.png) |
 
 ## Table of Contents
 
@@ -273,10 +274,3 @@ This project replaces paper complaints with a simple online system. Students get
 and see the progress, staff handle only their own category, and the administrator gets live reports.
 It is built with common tools (PHP, MySQL, XAMPP), so it is easy to install and understand.
 
-## 19. Author
-
-- **Name:** Your Name
-- **Branch:** Your Branch
-- **College:** Your College Name
-- **Year:** 2026
-- **Guide:** Your Guide Name
