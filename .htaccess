@@ -1,0 +1,7 @@
+# Apache 2.4 (XAMPP). Keeps configuration, SQL and docs out of the web.
+Options -Indexes
+DirectoryIndex home.php index.php
+
+<FilesMatch "^\.|\.(sql|md|log|lock|example)$|^composer\.json$">
+    Require all denied
+</FilesMatch>

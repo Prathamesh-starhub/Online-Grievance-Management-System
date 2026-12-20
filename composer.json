@@ -1,0 +1,9 @@
+{
+    "name": "ican/grievance-management-system",
+    "description": "ICAN Online Grievance Management System (PHP + MySQL)",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "phpmailer/phpmailer": "^6.9"
+    }
+}
